@@ -1,0 +1,14 @@
+C:\Users\USER\una-sdm-lista-04\bin\Debug\net10.0\una-sdm-lista-04.exe
+C:\Users\USER\una-sdm-lista-04\bin\Debug\net10.0\una-sdm-lista-04.deps.json
+C:\Users\USER\una-sdm-lista-04\bin\Debug\net10.0\una-sdm-lista-04.runtimeconfig.json
+C:\Users\USER\una-sdm-lista-04\bin\Debug\net10.0\una-sdm-lista-04.dll
+C:\Users\USER\una-sdm-lista-04\bin\Debug\net10.0\una-sdm-lista-04.pdb
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\una-sdm-lista-04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\una-sdm-lista-04.AssemblyInfoInputs.cache
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\una-sdm-lista-04.AssemblyInfo.cs
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\una-sdm-lista-04.csproj.CoreCompileInputs.cache
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\una-sdm-lista-04.dll
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\refint\una-sdm-lista-04.dll
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\una-sdm-lista-04.pdb
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\una-sdm-lista-04.genruntimeconfig.cache
+C:\Users\USER\una-sdm-lista-04\obj\Debug\net10.0\ref\una-sdm-lista-04.dll
